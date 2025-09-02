@@ -1,0 +1,24 @@
+/* Dark Mode Variables */
+[data-bs-theme="dark"] {
+    --primary: #34495e;
+    --secondary: #4a90e2;
+    --success: #27ae60;
+    --warning: #e67e22;
+    --danger: #c0392b;
+    --light-bg: #1a1c23;
+    --card-bg: #212529;
+    --text-primary: #f8f9fa;
+    --text-secondary: #adb5bd;
+    --border-color: #343a40;
+    --scrollbar-thumb: rgba(180, 180, 180, 0.4);
+    --scrollbar-track: rgba(50, 50, 50, 0.1);
+}
+
+[data-bs-theme="dark"] .sidebar .logo-text {
+    color: var(--text-primary);
+}
+
+[data-bs-theme="dark"] .quick-link {
+    color: var(--text-primary);
+    background-color: rgba(52, 152, 219, 0.1);
+}

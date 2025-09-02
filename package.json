@@ -1,0 +1,39 @@
+{
+    "name": "community-hub",
+    "version": "1.0.0",
+    "description": "A responsive intranet web application for community engagement with virtual bulletin boards, announcements, and collaborative tools",
+    "main": "public/js/main.js",
+    "scripts": {
+      "start": "npx serve public",
+      "build": "echo 'No build step needed for static site'",
+      "lint": "eslint public/js/**/*.js",
+      "format": "prettier --write public/**/*.{js,css,html}",
+      "test": "echo 'No tests configured yet'",
+      "supabase:db": "supabase db diff --use-migra --schema public -f supabase/migrations/$(date +'%Y%m%d%H%M%S')_new_migration.sql",
+      "supabase:studio": "supabase start && supabase status"
+    },
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/your-username/community-hub.git"
+    },
+    "keywords": [
+      "intranet",
+      "community",
+      "dashboard",
+      "supabase",
+      "bootstrap",
+      "material-design"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "bugs": {
+      "url": "https://github.com/your-username/community-hub/issues"
+    },
+    "homepage": "https://github.com/your-username/community-hub#readme",
+    "devDependencies": {
+      "eslint": "^8.56.0",
+      "prettier": "^3.1.1",
+      "serve": "^14.2.1",
+      "supabase": "^1.143.3"
+    }
+  }

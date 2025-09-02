@@ -1,0 +1,18 @@
+[build]
+  publish = "public"
+  command = "echo 'No build command needed for static site'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[dev]
+  command = "npx serve public"
+  port = 8888
+  targetPort = 8888
+  framework = "#custom"
+
+[context.production.environment]
+  SUPABASE_URL = "YOUR_SUPABASE_URL"
+  SUPABASE_KEY = "YOUR_SUPABASE_ANON_KEY"
